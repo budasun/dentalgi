@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand */
+  --color-primary: #0F2942;
+  --color-accent: #C9A227;
+  --color-accent-hover: #A88419;
+  --color-turquoise: #0E7490;
+
+  /* CTA */
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #1EBE57;
+
+  /* Surfaces */
+  --color-background: #FFFFFF;
+  --color-surface-alt: #F4F7FA;
+  --color-card: #FFFFFF;
+  --color-border: #DDE5ED;
+
+  /* Text */
+  --color-text-primary: #000000;
+  --color-text-secondary: #1F2937;
+
+  /* shadcn/ui semantic tokens (HSL-free hex mapped via tailwind) */
+  --background: 0 0% 100%;
+  --foreground: 0 0% 0%;
+  --primary: 210 63% 16%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 46 72% 47%;
+  --accent-foreground: 210 63% 16%;
+  --muted: 210 29% 97%;
+  --muted-foreground: 215 28% 17%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 0%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 0%;
+  --border: 210 24% 87%;
+  --input: 210 24% 87%;
+  --ring: 210 63% 16%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading text-foreground;
+  }
+}
